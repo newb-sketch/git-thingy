@@ -23,11 +23,13 @@
       padding: 10px 20px;
       border: 3px dashed white;
       border-radius: 6px;
+      font-family: monospace;
+      font-size: 190%;
     }
     .white {
       color: white;
       position: fixed;
-      z-index: 2;
+      z-index: 3;
       overflow: cut;
       margin-top: 10%;
       height: 20%;
@@ -35,7 +37,7 @@
       background-color: rgb(140, 140, 247);
       overflow: auto;
       border-radius: 10px;
-      border: ;
+      padding: 6px 7px;
     }
         .wwhite {
       color: white;
@@ -50,12 +52,77 @@
       z-index: 3;
     }
     .ralsei {
-      margin-top: 15%;
-      margin-left: 65%;
+      margin-top: 10%;
+      margin-left: 80%;
     }
     .cool-frame {
       border: 6px groove green;
     }
+    .custom-line {
+      width: 60%;
+     margin: 20px auto; 
+      border-bottom: 3px solid white ;
+    }
+    .ralseito{
+      position: fixed;
+      z-index: 3;
+      margin-top: 20%;
+      margin-left: 75%;
+    }
+    .cooler-frame {
+      border: 6px ridge yellowgreen;
+    }
+    .wallpaper-art{
+      position: fixed;
+      z-index: 1;
+      width: 35%;
+      border: 6px double rgb(102, 102, 255);
+      margin-top: 7%;
+      margin-left: 63%;
+      border-radius: 7px;
+    }
+    
+    .My-art {
+      position: fixed;
+      z-index: 100;
+      background-color: rgb(186, 179, 255);
+      margin-top: 5%;
+      padding: 3px 4px;
+      border: 2px dotted purple;
+      margin-left: 80%;
+      border-radius: 5px;
+    }
+    h1.My-art:hover {
+      color: blue;
+      background-color: cyan;
+      border: 4px dashed white;
+      margin-top: 5%;
+    }
+    img.wallpaper-art:active {
+      background-color: red;
+      animation-duration: 4s;
+      animation-name: rotate;
+    }
+    @keyframes shake {
+      0% {background-color: red; left: 0px;}
+      25% {background-color: blue; left: 0px;}
+      0% {background-color: purple; left: 200px;}
+      75% {background-color: red; left: 400px;}
+      100% {background-color: red; left: 0px;}
+    }
+    @keyframes rotate {
+      from {
+        rotate: 0deg;
+      }
+      to {
+        rotate: 360deg;
+      }
+    }
+    h2#title-basically:active {
+      animation-name: big-scale-thingy;
+      animation-duration: 10s;
+    }
+    
   </style>
 </head>
 <body>
@@ -71,5 +138,10 @@ and uh yeah yk what.. happaned i guess or i want you to know if you don't uh fuc
 nah just kidding lol.... TwT</p>
 <p  class="wwhite"></p>
 <img src="Ralsei!.png" class="art , ralsei , cool-frame" width="250px">
+<div class="custom-line"></div>
+<img src="Mothsei.png" width="350px" class="ralseito , cooler-frame">
+<img src="art-wallpaper.png" class="wallpaper-art">
+<h1 class="My-art">My art</h1>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 </body>
 </html>
